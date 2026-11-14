@@ -1,1 +1,3 @@
-deleted.
+# MyTestProject
+
+A test repository.
